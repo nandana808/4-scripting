@@ -1,11 +1,6 @@
-import sys
 from datetime import datetime
 
-if len(sys.argv) < 2:
-    print("Error: Please provide your name.")
-    sys.exit(1)
-
-name = sys.argv[1]
+name = input("Enter your name: ")
 
 current_time = datetime.now().astimezone()
 
