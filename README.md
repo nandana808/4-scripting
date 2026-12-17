@@ -28,16 +28,9 @@ Example output:
 
     Hello Nandana, right now the time is 2026-12-17 09:17:14 IST
 
-## Error Handling
-
-Both scripts display an error message if the user does not provide a name.
-
-    Error: Please provide your name.
-
 ## Concepts Used
 
 - Bash scripting
 - Python programming
 - Command-line arguments
 - Date and time handling
-- Error handling
