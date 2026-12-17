@@ -1,36 +1,48 @@
 # Task 4 - Scripting
 
-This project contains simple Bash and Python scripts that greet the user and display the current date and time.
+This project contains two simple scripts written in Bash and Python. Both scripts greet the user and display the current date and time.
 
 ## Files
 
-- hello.sh - Bash script that accepts a name and displays a greeting with the current date and time.
-- hello.py - Python script that accepts a name and displays a greeting with the current date and time.
+- `hello.sh` - Bash script that accepts a name as a command-line argument and displays a greeting with the current date and time.
+- `hello.py` - Python script that asks the user to enter their name and displays a greeting with the current date and time.
 
 ## Bash Script
 
 Run the following commands:
 
-    chmod +x hello.sh
-    ./hello.sh Nandana
+```bash
+chmod +x hello.sh
+./hello.sh Nandana
+```
 
 Example output:
 
-    Hello Nandana, right now the time is 2026-12-17 09:15:05 IST
+```text
+Hello Nandana, right now the time is 2026-12-17 22:10:25 IST
+```
 
 ## Python Script
 
 Run the following command:
 
-    python3 hello.py Nandana
+```bash
+python3 hello.py
+```
+
+Enter your name when prompted.
 
 Example output:
 
-    Hello Nandana, right now the time is 2026-12-17 09:17:14 IST
+```text
+Enter your name: Nandana
+Hello Nandana, right now the time is 2026-12-17 22:11:23 IST
+```
 
 ## Concepts Used
 
 - Bash scripting
 - Python programming
 - Command-line arguments
+- User input
 - Date and time handling
